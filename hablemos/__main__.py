@@ -17,8 +17,9 @@ import argparse
 import os
 import re
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from . import lessons as L
 from . import render as R
@@ -63,22 +64,44 @@ def _items_for(week, dkey, slot):
 
 # ---------- commands ----------
 
+def _resolve(a):
+    """Work out the config, local time, day and lesson file for this run.
+
+    A week file can override the schedule (e.g. the learner is travelling):
+        schedule:
+          timezone: Europe/Zurich
+          slots: {morning: "07:30", evening: "18:30"}
+    The week is first looked up by home-time date, then re-checked in the
+    override's time zone, since the two can fall on different days.
+    """
+    base = L.load_config()
+    cfg = base
+    week, path = None, None
+    for _ in range(2):
+        now = datetime.fromisoformat(a.at).astimezone(ZoneInfo(cfg["timezone"])) \
+            if a.at else L.now_local(cfg)
+        day = date.fromisoformat(a.date) if a.date else now.date()
+        path = L.lesson_path(day)
+        week = L.load_week(path) if path.exists() else None
+        new_cfg = {**base, **((week or {}).get("schedule") or {})}
+        if new_cfg == cfg:
+            break
+        cfg = new_cfg
+    return cfg, now, day, path, week
+
+
 def cmd_send(a):
-    cfg = L.load_config()
-    now = L.now_local(cfg)
-    day = date.fromisoformat(a.date) if a.date else now.date()
+    cfg, now, day, path, week = _resolve(a)
     state = L.load_state()
 
     slots = [a.slot] if a.slot else L.due_slots(cfg, now, state)
     if not slots:
-        print(f"{now:%a %H:%M} — nothing due.")
+        print(f"{now:%a %H:%M %Z} — nothing due.")
         return
 
-    path = L.lesson_path(day)
-    if not path.exists():
+    if week is None:
         print(f"⚠️  No lesson file for this week: {path.name}")
         return
-    week = L.load_week(path)
 
     chat_id = os.environ.get("TELEGRAM_TEST_CHAT_ID" if a.test else "TELEGRAM_CHAT_ID")
     for slot in slots:
@@ -113,6 +136,18 @@ def cmd_check(a):
         errors.append(f"week_of ({week.get('week_of')}) doesn't match file name ({path.stem})")
     if date.fromisoformat(path.stem).weekday() != 6:
         errors.append("file name must be a Sunday's date")
+
+    sched = week.get("schedule") or {}
+    if sched.get("timezone"):
+        try:
+            ZoneInfo(sched["timezone"])
+        except Exception:  # noqa: BLE001
+            errors.append(f"unknown time zone in schedule: {sched['timezone']}")
+    slots = sched.get("slots") or L.load_config()["slots"]
+    for dkey in (week.get("days") or {}):
+        for slot in week["days"][dkey]:
+            if slot not in slots:
+                errors.append(f"{dkey}/{slot}: no send time for slot '{slot}'")
 
     for dkey, slot, block in L.all_blocks(week):
         try:
@@ -223,6 +258,7 @@ def main():
     s.add_argument("--test", action="store_true", help="send to TELEGRAM_TEST_CHAT_ID")
     s.add_argument("--date", help="YYYY-MM-DD (default: today)")
     s.add_argument("--slot", help="force a slot, e.g. morning / evening")
+    s.add_argument("--at", help="pretend it's this moment (ISO, with offset) — for testing")
     s.set_defaults(fn=cmd_send)
 
     s = sub.add_parser("preview")

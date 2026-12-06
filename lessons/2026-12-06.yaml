@@ -1,0 +1,360 @@
+# Week 2 — hacer · CALIBRATION (continued) · Geneva week 🇨🇭
+# The learner is in Geneva this week, so messages go out on Geneva time,
+# and the conversation and voice-note prompts assume you're apart (calls + voice notes).
+# Levels still mixed on purpose (A1 → B1).
+
+week_of: 2026-12-06
+level: calibration
+
+schedule:
+  timezone: Europe/Zurich
+  slots:
+    morning: "07:30"   # 1:30am New York
+    evening: "18:30"   # 12:30pm New York: the prompt for that evening's call
+
+verb:
+  infinitive: hacer
+  meaning: to do · to make
+  notes: "Irregular: **hago** (yo), **hice / hizo** (past), **haré** (future). Weather uses hacer: **hace frío**, **hace sol**, **hace viento**. And **hace + time** = ago: _llegué hace tres días_."
+  tenses:
+    #             yo      tú         él/ella/usted  nosotros    ellos/ustedes
+    presente:    [hago,   haces,     hace,          hacemos,    hacen]
+    preterito:   [hice,   hiciste,   hizo,          hicimos,    hicieron]
+    imperfecto:  [hacía,  hacías,    hacía,         hacíamos,   hacían]
+    futuro:      [haré,   harás,     hará,          haremos,    harán]
+  examples:
+    - es: Hace mucho frío en Ginebra.
+      en: It's very cold in Geneva.
+    - es: ¿Qué hiciste ayer?
+      en: What did you do yesterday?
+    - es: Hago la maleta.
+      en: I'm packing my suitcase.
+    - es: Llegué hace tres días.
+      en: I arrived three days ago.
+
+words:
+  new: [hacer, tiempo, viento, reunión, lago, maleta, tren, idioma]
+  reinforce: [querer, quisiera, todavía, ayer, mucho, también]
+
+days:
+  sun:
+    morning:
+      - type: verb_card
+      - type: note
+        text: "🇨🇭 **Semana 2: ¡Ginebra!** Seguimos calibrando: frases fáciles y difíciles, mezcladas. Esta semana están lejos, así que las **notas de voz** son las protagonistas. 🎙️ Y si **todavía** no hiciste la prueba de nivel del Cervantes… ¡hay **tiempo**!"
+        en: "Week 2: Geneva! We're still calibrating: easy and hard sentences, mixed. You're apart this week, so voice notes are the stars. And if you still haven't done the Cervantes placement test… there's time!"
+    evening:
+      type: voice
+      title: Reto de voz — llegada
+      prompt:
+        es: "Nota de voz: ¿Qué **tiempo** hace en Ginebra? ¿Qué vas a hacer esta semana?"
+        en: "Voice note: What's the weather like in Geneva? What are you going to do this week?"
+      starters:
+        - es: Hoy en Ginebra hace…
+          en: Today in Geneva it's…
+        - es: Esta semana voy a hacer…
+          en: This week I'm going to do…
+        - es: Tengo muchas reuniones.
+          en: I have a lot of meetings.
+
+  mon:
+    morning:
+      - type: story
+        title: Sofía llega a Ginebra
+        glosses:
+          viaje de trabajo: work trip
+          a veces: sometimes
+          cerca de: near
+          fuente: fountain
+          allá: (over) there
+        lines:
+          - es: Sofía **hace** un viaje de trabajo a Ginebra, en Suiza.
+            en: Sofía is taking a work trip to Geneva, in Switzerland.
+          - es: En diciembre **hace** **mucho** frío, y a veces **hace** **viento**.
+            en: In December it's very cold, and sometimes it's windy.
+          - es: Sofía trabaja con las Naciones Unidas. Su oficina está cerca del Palacio de las Naciones.
+            en: Sofía works with the United Nations. Her office is near the Palais des Nations.
+          - es: Por la mañana, **hace** café en el hotel y mira el **lago**.
+            en: In the morning, she makes coffee at the hotel and looks at the lake.
+          - es: "En el lago hay una fuente enorme: el Jet d'Eau."
+            en: "In the lake there's an enormous fountain: the Jet d'Eau."
+          - es: "Mateo y Lola están en Nueva York. Mateo le escribe: «¿Qué **haces**? ¿Qué **tiempo** **hace** allá?»"
+            en: 'Mateo and Lola are in New York. Mateo writes to her: "What are you up to? What''s the weather like there?"'
+        question:
+          es: ¿Qué tiempo hace en Ginebra en diciembre?
+          en: What's the weather like in Geneva in December?
+      - type: recall
+        items:
+          - en: It's very cold today.
+            es: Hoy hace mucho frío.
+          - en: What are you doing?
+            es: ¿Qué haces?
+          - en: I'm making coffee.
+            es: Hago café.
+          - en: It's windy by the lake.
+            es: Hace viento en el lago.
+    evening:
+      type: conversation
+      title: Llamada de hoy — tu día
+      prompt:
+        es: "En la llamada de hoy: describe tu día en Ginebra. El otro solo puede hacer preguntas… ¡en español!"
+        en: "On today's call: describe your day in Geneva. The other person can only ask questions… in Spanish!"
+      starters:
+        - es: Hoy hice…
+          en: Today I did…
+        - es: Por la mañana… / Por la tarde…
+          en: In the morning… / In the afternoon…
+      questions:
+        - es: ¿Qué hiciste hoy?
+          en: What did you do today?
+        - es: ¿Qué tiempo hace?
+          en: What's the weather like?
+        - es: ¿Qué comiste?
+          en: What did you eat?
+
+  tue:
+    morning:
+      - type: dialogue
+        title: Pausa para el café
+        intro: Sofía habla con Valentina, una colega chilena.
+        glosses:
+          ¿qué tal…?: how's…?
+          hice turismo: I went sightseeing
+          la Silla Rota: the Broken Chair
+          minas antipersonales: landmines
+          probar: to try (food)
+        lines:
+          - speaker: Valentina
+            es: ¡Hola, Sofía! ¿Qué tal tu primera semana en Ginebra?
+            en: Hi, Sofía! How's your first week in Geneva going?
+          - speaker: Sofía
+            es: ¡Muy bien! Pero **hace** un frío increíble.
+            en: Really good! But it's incredibly cold.
+          - speaker: Valentina
+            es: Es la «bise», el **viento** del norte. ¿Qué **hiciste** **ayer** después de la **reunión**?
+            en: That's the "bise", the north wind. What did you do yesterday after the meeting?
+          - speaker: Sofía
+            es: "**Hice** turismo. Vi la Silla Rota, en la Plaza de las Naciones."
+            en: I went sightseeing. I saw the Broken Chair, in the Place des Nations.
+          - speaker: Valentina
+            es: Es un símbolo contra las minas antipersonales. Oye, ¿**quieres** **hacer** algo esta noche?
+            en: It's a symbol against landmines. Hey, do you want to do something tonight?
+          - speaker: Sofía
+            es: ¡Claro! **Quisiera** probar una fondue.
+            en: Of course! I'd like to try a fondue.
+      - type: recall
+        items:
+          - en: What did you do yesterday?
+            es: ¿Qué hiciste ayer?
+          - en: I went sightseeing.
+            es: Hice turismo.
+            hint: Hice
+          - en: We did a lot of things.
+            es: Hicimos muchas cosas.
+          - en: Do you want to do something tonight?
+            es: ¿Quieres hacer algo esta noche?
+    evening:
+      type: voice
+      title: Reto de voz — ayer
+      prompt:
+        es: "Nota de voz: cuenta tres cosas que hiciste ayer."
+        en: "Voice note: tell three things you did yesterday."
+      starters:
+        - es: Ayer hice…
+          en: Yesterday I did…
+        - es: Después, fui a…
+          en: Afterwards, I went to…
+        - es: Por la noche, comí…
+          en: In the evening, I ate…
+
+  wed:
+    morning:
+      - type: story
+        title: Ginebra, ciudad internacional
+        glosses:
+          sede: headquarters
+          fundó: founded
+          relojes: watches
+          se oye: you hear
+          ginebrinos: people from Geneva
+        lines:
+          - es: Ginebra es una ciudad pequeña, pero muy internacional.
+            en: Geneva is a small city, but a very international one.
+          - es: Aquí está una de las oficinas más importantes de la ONU, y **también** la sede de la Organización Mundial de la Salud (OMS).
+            en: Here is one of the UN's most important offices, and also the headquarters of the World Health Organization (WHO).
+          - es: En 1863, un grupo de ginebrinos fundó la Cruz Roja.
+            en: In 1863, a group of people from Geneva founded the Red Cross.
+          - es: Antes del viaje, Sofía no sabía **mucho** de Suiza. Pensaba que solo **hacían** chocolate y relojes.
+            en: Before the trip, Sofía didn't know much about Switzerland. She thought they only made chocolate and watches.
+          - es: "Ahora sabe que en Suiza hay cuatro **idiomas** oficiales: alemán, francés, italiano y romanche."
+            en: "Now she knows Switzerland has four official languages: German, French, Italian and Romansh."
+          - es: En Ginebra se habla francés, pero en la ONU se oye español todos los días. ¡Es uno de sus seis **idiomas** oficiales!
+            en: In Geneva people speak French, but at the UN you hear Spanish every day. It's one of its six official languages!
+        question:
+          es: ¿Cuáles son los seis idiomas oficiales de la ONU?
+          en: What are the UN's six official languages?
+      - type: recall
+        title: Dilo en voz alta — el pasado
+        items:
+          - en: I thought they only made chocolate.
+            es: Pensaba que solo hacían chocolate.
+          - en: As a girl, I used to make cakes with my grandmother.
+            es: De niña, hacía pasteles con mi abuela.
+          - en: Spanish is an official language of the UN.
+            es: El español es un idioma oficial de la ONU.
+    evening:
+      type: conversation
+      title: Llamada de hoy — antes y ahora
+      prompt:
+        es: "En la llamada: ¿qué sabías de Suiza antes del viaje? ¿Qué te sorprende ahora?"
+        en: "On the call: what did you know about Switzerland before the trip? What surprises you now?"
+      starters:
+        - es: Antes pensaba que…
+          en: Before, I thought that…
+        - es: Me sorprende…
+          en: What surprises me is…
+      questions:
+        - es: ¿Qué hacías de niño/a en invierno?
+          en: What did you use to do in winter as a kid?
+        - es: ¿Cuántos idiomas hablas?
+          en: How many languages do you speak?
+
+  thu:
+    morning:
+      - type: gap_fill
+        title: Completa — del más fácil al más difícil
+        items:
+          - es: ¿Qué ___ (tú) hoy?
+            answer: haces
+            en: What are you doing today?
+          - es: En Ginebra ___ mucho frío.
+            answer: hace
+            en: It's very cold in Geneva.
+          - es: Yo ___ la maleta ahora mismo.
+            answer: hago
+            en: I'm packing my suitcase right now.
+          - es: Ayer Sofía ___ turismo por el lago.
+            answer: hizo
+            en: Yesterday Sofía went sightseeing around the lake.
+          - es: ¿Qué ___ ustedes el fin de semana pasado?
+            answer: hicieron
+            en: What did you all do last weekend?
+          - es: De niños, siempre ___ muñecos de nieve.
+            answer: hacíamos
+            en: As kids, we always used to make snowmen.
+          - es: Mañana ___ sol, según el pronóstico.
+            answer: hará
+            en: Tomorrow it'll be sunny, according to the forecast.
+          - es: Llegué a Ginebra ___ cuatro días.
+            answer: hace
+            en: I arrived in Geneva four days ago.
+      - type: recall
+        title: Dilo en voz alta — «hace» + tiempo
+        items:
+          - en: I arrived three days ago.
+            es: Llegué hace tres días.
+          - en: It'll be sunny tomorrow.
+            es: Mañana hará sol.
+          - en: I still haven't packed my suitcase.
+            es: Todavía no hice la maleta.
+            hint: Todavía no
+          - en: I've been working here for two years.
+            es: Hace dos años que trabajo aquí.
+            hint: Hace dos años que
+    evening:
+      type: voice
+      title: Reto de voz — el fin de semana
+      prompt:
+        es: "Nota de voz: ¿Qué vas a hacer este fin de semana? ¿Y qué harás al volver a casa?"
+        en: "Voice note: What are you going to do this weekend? And what will you do when you get back home?"
+      starters:
+        - es: Este fin de semana voy a…
+          en: This weekend I'm going to…
+        - es: Al volver a casa, haré…
+          en: When I get back home, I'll…
+
+  fri:
+    morning:
+      - type: story
+        title: La maleta
+        glosses:
+          de todo: a bit of everything
+          tuvo: (she) had
+          probó: (she) tried
+          próximo: next
+        lines:
+          - es: Es viernes. Sofía **hace** la **maleta** en el hotel.
+            en: It's Friday. Sofía is packing her suitcase at the hotel.
+          - es: "Esta semana **hizo** de todo: tuvo cinco **reuniones**, **hizo** turismo y probó la fondue."
+            en: "This week she did a bit of everything: she had five meetings, went sightseeing and tried fondue."
+          - es: "**Quería** comprar chocolate para Mateo… ¡y lo compró!"
+            en: She wanted to buy chocolate for Mateo… and she bought it!
+          - es: Mañana toma el **tren** al aeropuerto.
+            en: Tomorrow she takes the train to the airport.
+          - es: "En el avión, va a **hacer** una lista: «Cosas que **quiero** **hacer** en mi próximo viaje»."
+            en: 'On the plane, she''s going to make a list: "Things I want to do on my next trip."'
+      - type: voice
+        title: Reto de voz — tu lista
+        prompt:
+          es: "Nota de voz: tres cosas que quieres hacer en tu próximo viaje."
+          en: "Voice note: three things you want to do on your next trip."
+        starters:
+          - es: En mi próximo viaje, quiero…
+            en: On my next trip, I want to…
+          - es: También quisiera…
+            en: I'd also like to…
+    evening:
+      type: conversation
+      title: Llamada de hoy — balance de la semana
+      prompt:
+        es: "En la llamada: ¿qué hiciste esta semana? Cuenta lo mejor y lo peor."
+        en: "On the call: what did you do this week? Tell the best part and the worst."
+      starters:
+        - es: Lo mejor de la semana fue…
+          en: The best part of the week was…
+        - es: Lo peor fue…
+          en: The worst part was…
+        - es: Si vuelvo, quiero hacer…
+          en: If I go back, I want to do…
+
+  sat:
+    morning:
+      type: quiz
+      intro: Quiz del sábado — de fácil a difícil. ¡Opcional! 🎉
+      questions:
+        - question: "[A1] \"What are you doing?\""
+          options: ["¿Qué haces?", "¿Qué hace tú?", "¿Qué hago?"]
+          answer: 0
+          explanation: "tú → haces"
+        - question: "[A1] How do you say \"It's cold\" (the weather)?"
+          options: [Hace frío, Es frío, Tiene frío]
+          answer: 0
+          explanation: "Weather uses hacer: hace frío. (Feeling cold yourself is tengo frío.)"
+        - question: "[A1] Yo ___ la maleta."
+          options: [hago, haco, hace]
+          answer: 0
+          explanation: "The yo form is irregular: hago."
+        - question: "[A2] \"¿Qué hiciste ayer?\" means…"
+          options: ["What did you do yesterday?", "What are you doing tomorrow?", "What do you do every day?"]
+          answer: 0
+          explanation: "hiciste = you did (preterite)."
+        - question: "[A2] Ella ___ turismo el lunes."
+          options: [hizo, hació, hice]
+          answer: 0
+          explanation: "él/ella → hizo (with a z!)."
+        - question: "[B1] \"Llegué hace tres días\" means…"
+          options: [I arrived three days ago, I'll arrive in three days, I've been arriving for three days]
+          answer: 0
+          explanation: "hace + time after a past verb = ago."
+        - question: "[B1] \"Mañana hará sol\" means…"
+          options: [Tomorrow it'll be sunny, Tomorrow it was sunny, Tomorrow I'll make the sun]
+          answer: 0
+          explanation: "hará = it will do/make → weather in the future."
+        - question: "🇺🇳 ¿Cuántos idiomas oficiales tiene la ONU?"
+          options: [Seis, Cuatro, Diez]
+          answer: 0
+          explanation: "Árabe, chino, español, francés, inglés y ruso."
+    evening:
+      type: note
+      text: "📊 ¡Dos semanas de calibración! ¿Qué fue fácil? ¿Qué fue difícil? Cuéntalo aquí, en español o en inglés. 👇 Y… ¡buen viaje de vuelta! ✈️"
+      en: "Two weeks of calibration! What was easy? What was hard? Tell us here, in Spanish or English. And… safe travels home!"
