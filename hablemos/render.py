@@ -53,20 +53,31 @@ def _glosses(glosses: dict) -> list[str]:
 # ---------- block renderers ----------
 
 def verb_card(block: dict, week: dict) -> list:
-    v = week["verb"]
-    lines = [
-        _header("📌", f"Verbo de la semana: {v['infinitive']}"),
-        f"<i>{fmt(v['meaning'])}</i>",
-    ]
-    if v.get("notes"):
-        lines += ["", fmt(v["notes"])]
-    for tense in block.get("tenses") or list(v["tenses"]):
-        forms = v["tenses"][tense]
-        lines += ["", f"<b>{TENSE_LABELS.get(tense, tense)}</b>"]
-        lines += [f"{p} → <b>{fmt(f)}</b>" for p, f in zip(PRONOUNS, forms)]
-    if v.get("examples"):
-        lines += ["", "<i>Ejemplos</i>"]
-        lines += [f"• {fmt(e['es'])}\n   {spoiler(e['en'])}" for e in v["examples"]]
+    """One card for the week's verb(s). `verbs: [hacer]` in the block picks a subset."""
+    from .lessons import week_verbs
+    verbs = week_verbs(week)
+    if block.get("verbs"):
+        verbs = [v for v in verbs if v["infinitive"] in block["verbs"]]
+    names = " + ".join(v["infinitive"] for v in verbs)
+    title = f"Verbo de la semana: {names}" if len(verbs) == 1 else f"Verbos de la semana: {names}"
+    lines = [_header("📌", block.get("title", title))]
+    if block.get("intro"):
+        lines.append(fmt(block["intro"]))
+    for v in verbs:
+        if len(verbs) > 1:
+            lines += ["", f"━━ <b>{fmt(v['infinitive'].upper())}</b> ━━"]
+        lines.append(f"<i>{fmt(v['meaning'])}</i>")
+        if v.get("notes"):
+            lines += ["", fmt(v["notes"])]
+        for tense in block.get("tenses") or list(v["tenses"]):
+            if tense not in v["tenses"]:
+                continue
+            forms = v["tenses"][tense]
+            lines += ["", f"<b>{TENSE_LABELS.get(tense, tense)}</b>"]
+            lines += [f"{p} → <b>{fmt(f)}</b>" for p, f in zip(PRONOUNS, forms)]
+        if v.get("examples"):
+            lines += ["", "<i>Ejemplos</i>"]
+            lines += [f"• {fmt(e['es'])}\n   {spoiler(e['en'])}" for e in v["examples"]]
     words = week.get("_vocab_words", [])
     if words:
         lines += ["", "🧺 <i>Palabras de la semana</i>"]

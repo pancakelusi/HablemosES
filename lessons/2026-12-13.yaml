@@ -1,0 +1,360 @@
+# Week 3 — querer + hacer · REVIEW WEEK · Christmas prep 🎄
+# No new verb: the two verbs so far, used together ("¿Qué quieres hacer…?").
+# Back to the default New York schedule (no `schedule:` override).
+
+week_of: 2026-12-13
+level: review
+
+verbs:
+  - infinitive: querer
+    meaning: to want · to love (a person)
+    notes: "**quiero** (present) · **quería** (wanted, background) · **quise** (tried) · **quisiera** (I'd like, polite)"
+    tenses:
+      #             yo       tú         él/ella/usted  nosotros     ellos/ustedes
+      presente:    [quiero,  quieres,   quiere,        queremos,    quieren]
+      preterito:   [quise,   quisiste,  quiso,         quisimos,    quisieron]
+      imperfecto:  [quería,  querías,   quería,        queríamos,   querían]
+  - infinitive: hacer
+    meaning: to do · to make
+    notes: "**hago** (present) · **hice / hizo** (did) · **hacía** (used to do) · **haré** (will do) · **hace frío** (weather)"
+    tenses:
+      presente:    [hago,    haces,     hace,          hacemos,     hacen]
+      preterito:   [hice,    hiciste,   hizo,          hicimos,     hicieron]
+      imperfecto:  [hacía,   hacías,    hacía,         hacíamos,    hacían]
+      futuro:      [haré,    harás,     hará,          haremos,     harán]
+
+words:
+  new: [regalo, árbol, adorno, lista, galleta, envolver, Nochebuena, receta]
+  reinforce: [quisiera, todavía, ayer, tiempo, mucho, también]
+
+days:
+  sun:
+    morning:
+      - type: verb_card
+        title: "Repaso: querer + hacer"
+        intro: "🎄 Semana 3: **sin verbo nuevo**. Esta semana usamos los dos juntos: _¿Qué quieres hacer?_"
+        tenses: [presente, preterito]
+      - type: note
+        text: "La combinación más útil del español: **querer + hacer**. ¿Qué **quieres** **hacer** hoy? **Quiero** **hacer** galletas. ¿Qué **querías** **hacer** de niña? 🍪"
+        en: "The most useful combo in Spanish: querer + hacer. What do you want to do today? I want to make cookies. What did you want to do as a kid?"
+    evening:
+      type: conversation
+      title: Charla de hoy — diciembre
+      prompt:
+        es: "Hagan juntos una **lista**: cinco cosas que quieren hacer antes de fin de año."
+        en: "Make a list together: five things you want to do before the end of the year."
+      starters:
+        - es: Quiero hacer…
+          en: I want to do / make…
+        - es: ¿Quieres ir a…?
+          en: Do you want to go to…?
+        - es: Este año no quiero…
+          en: This year I don't want to…
+
+  mon:
+    morning:
+      - type: story
+        title: La lista de Navidad
+        glosses:
+          piensa: (he) thinks
+          hueso: bone
+          caja: box
+          en algún lugar: somewhere
+        lines:
+          - es: Es diciembre en Brooklyn y **hace** **mucho** frío. Sofía **quiere** **hacer** una **lista**.
+            en: It's December in Brooklyn and it's very cold. Sofía wants to make a list.
+          - es: —¿Qué **quieres** de **regalo**? —le pregunta a Mateo.
+            en: '"What do you want as a present?" she asks Mateo.'
+          - es: Mateo piensa. —**Quiero** un suéter… y **también** **quiero** **hacer** **galletas** contigo.
+            en: Mateo thinks. "I want a sweater… and I also want to make cookies with you."
+          - es: Lola mira la **lista**. Ella **quiere** un hueso nuevo, ¡claro!
+            en: Lola looks at the list. She wants a new bone, of course!
+          - es: Este fin de semana **hacen** el **árbol** de Navidad. ¿Y los **adornos**? Están en una caja… en algún lugar.
+            en: This weekend they're putting up the Christmas tree. And the ornaments? They're in a box… somewhere.
+        question:
+          es: ¿Qué quiere Mateo de regalo?
+          en: What does Mateo want as a present?
+      - type: recall
+        items:
+          - en: What do you want for Christmas?
+            es: ¿Qué quieres para Navidad?
+          - en: I want to make cookies.
+            es: Quiero hacer galletas.
+          - en: We're making a list.
+            es: Hacemos una lista.
+          - en: It's very cold — I want a hot chocolate.
+            es: Hace mucho frío, quiero un chocolate caliente.
+    evening:
+      type: conversation
+      title: Charla de hoy — la lista de regalos
+      prompt:
+        es: "Hagan la lista de regalos de este año, solo en español: ¿para quién? ¿Qué quiere cada persona?"
+        en: "Make this year's gift list, only in Spanish: who's it for? What does each person want?"
+      starters:
+        - es: Para mi mamá, quiero comprar…
+          en: For my mom, I want to buy…
+        - es: ¿Qué quiere tu hermano?
+          en: What does your brother want?
+        - es: No sé qué quiere…
+          en: I don't know what… wants.
+
+  tue:
+    morning:
+      - type: dialogue
+        title: En el mercado navideño
+        glosses:
+          vidrio: glass
+          a mano: by hand
+          ¿cuánto cuestan?: how much are they?
+          para regalo: gift-wrapped
+        lines:
+          - speaker: Vendedora
+            es: ¡Buenas tardes! ¿Qué desean?
+            en: Good afternoon! What would you like?
+          - speaker: Sofía
+            es: "**Quisiera** ver esos **adornos** de vidrio, por favor."
+            en: I'd like to see those glass ornaments, please.
+          - speaker: Vendedora
+            es: Claro. Los **hacemos** a mano, aquí en Nueva York.
+            en: Of course. We make them by hand, here in New York.
+          - speaker: Mateo
+            es: ¡Qué bonitos! ¿Cuánto cuestan?
+            en: How pretty! How much are they?
+          - speaker: Vendedora
+            es: Quince dólares cada uno.
+            en: Fifteen dollars each.
+          - speaker: Sofía
+            es: "**Queremos** dos. ¿Nos los puede **envolver** para **regalo**?"
+            en: We'd like two. Could you gift-wrap them for us?
+          - speaker: Vendedora
+            es: ¡Por supuesto!
+            en: Of course!
+      - type: recall
+        items:
+          - en: I'd like to see those ornaments.
+            es: Quisiera ver esos adornos.
+          - en: How much are they?
+            es: ¿Cuánto cuestan?
+          - en: We want two.
+            es: Queremos dos.
+          - en: Can you gift-wrap it for me?
+            es: ¿Me lo puede envolver para regalo?
+            hint: ¿Me lo puede…
+    evening:
+      type: conversation
+      title: Charla de hoy — Navidades de niños
+      prompt:
+        es: "¿Qué hacían en Navidad cuando eran niños? ¿Qué querían de regalo?"
+        en: "What did you do at Christmas when you were kids? What did you want as presents?"
+      starters:
+        - es: De niña, en Navidad hacíamos…
+          en: As a girl, at Christmas we used to…
+        - es: Siempre quería…
+          en: I always wanted…
+        - es: Un año, mi familia hizo…
+          en: One year, my family did / made…
+      questions:
+        - es: ¿Qué comían en Nochebuena?
+          en: What did you eat on Christmas Eve?
+        - es: ¿Cuál fue tu regalo favorito?
+          en: What was your favorite present?
+
+  wed:
+    morning:
+      - type: story
+        title: La Navidad en el mundo hispano
+        glosses:
+          se reúnen: get together
+          masa de maíz: corn dough
+          hojas de plátano: plantain leaves
+          ganar: to win
+          los Reyes Magos: the Three Kings
+        lines:
+          - es: "En México, del 16 al 24 de diciembre, **hacen** las posadas: fiestas con piñatas, tamales y canciones."
+            en: "In Mexico, from December 16th to 24th, they hold the posadas: parties with piñatas, tamales and songs."
+          - es: En Venezuela, las familias se reúnen para **hacer** hallacas, un plato de masa de maíz envuelto en hojas de plátano.
+            en: In Venezuela, families get together to make hallacas, a dish of corn dough wrapped in plantain leaves.
+          - es: En España, el 22 de diciembre, millones de personas **quieren** ganar «El Gordo», la lotería de Navidad.
+            en: In Spain, on December 22nd, millions of people want to win "El Gordo", the Christmas lottery.
+          - es: La **Nochebuena** es el 24 de diciembre. Muchas familias **hacen** la cena grande esa noche, no el 25.
+            en: Christmas Eve is December 24th. Many families have the big dinner that night, not on the 25th.
+          - es: Y en muchos países, los niños reciben **regalos** de los Reyes Magos el 6 de enero.
+            en: And in many countries, children get presents from the Three Kings on January 6th.
+        question:
+          es: ¿Qué tradición quieres probar este año?
+          en: Which tradition do you want to try this year?
+      - type: recall
+        items:
+          - en: In Mexico they have posadas.
+            es: En México hacen posadas.
+          - en: Christmas Eve is December 24th.
+            es: La Nochebuena es el 24 de diciembre.
+          - en: I want to try hallacas.
+            es: Quiero probar las hallacas.
+    evening:
+      type: conversation
+      title: Charla de hoy — tradiciones
+      prompt:
+        es: "¿Qué tradiciones quieren hacer este año? ¿Alguna nueva?"
+        en: "Which traditions do you want to do this year? Any new ones?"
+      starters:
+        - es: Este año quiero hacer…
+          en: This year I want to do / make…
+        - es: Mi familia siempre hacía…
+          en: My family always used to…
+      questions:
+        - es: ¿Qué hacía tu familia en Nochebuena?
+          en: What did your family do on Christmas Eve?
+        - es: ¿Quieres hacer hallacas o tamales algún día?
+          en: Do you want to make hallacas or tamales someday?
+
+  thu:
+    morning:
+      - type: gap_fill
+        title: Completa — querer y hacer, del más fácil al más difícil
+        items:
+          - es: ¿Qué ___ (tú) para Navidad? (querer)
+            answer: quieres
+            en: What do you want for Christmas?
+          - es: Nosotros ___ galletas los domingos. (hacer)
+            answer: hacemos
+            en: We make cookies on Sundays.
+          - es: ___ un café con leche, por favor. (querer, educado)
+            answer: Quisiera
+            en: I'd like a coffee with milk, please.
+          - es: Ayer yo ___ la lista de regalos. (hacer)
+            answer: hice
+            en: Yesterday I made the gift list.
+          - es: De niña, siempre ___ una bicicleta. (querer)
+            answer: quería
+            en: As a girl, I always wanted a bike.
+          - es: El año pasado, ellos ___ una fiesta enorme. (hacer)
+            answer: hicieron
+            en: Last year, they threw a huge party.
+          - es: Mañana ___ el árbol, si hay tiempo. (nosotros, hacer)
+            answer: haremos
+            en: Tomorrow we'll put up the tree, if there's time.
+          - es: Sofía ___ envolver los regalos, pero no encontró el papel. (querer)
+            answer: quiso
+            en: Sofía tried to wrap the presents, but couldn't find the paper.
+      - type: recall
+        title: Dilo en voz alta — los dos juntos
+        items:
+          - en: What do you want to do on Christmas Eve?
+            es: ¿Qué quieres hacer en Nochebuena?
+          - en: I wanted to make a cake, but I didn't have time.
+            es: Quería hacer un pastel, pero no tuve tiempo.
+            hint: Quería hacer
+          - en: What will you do on New Year's?
+            es: ¿Qué harás en Año Nuevo?
+    evening:
+      type: conversation
+      title: Charla de hoy — la receta
+      prompt:
+        es: "Elijan una **receta** navideña y hagan la lista de ingredientes, solo en español."
+        en: "Choose a holiday recipe and make the ingredient list, only in Spanish."
+      starters:
+        - es: Para la receta, necesitamos…
+          en: For the recipe, we need…
+        - es: ¿Quieres hacer…?
+          en: Do you want to make…?
+        - es: Yo hago… y tú haces…
+          en: I'll make… and you make…
+
+  fri:
+    morning:
+      - type: story
+        title: Una semana muy navideña
+        glosses:
+          compraron: they bought
+          solo: by himself
+          usó: (he) used
+          le mandó: sent her
+          probar: to taste
+        lines:
+          - es: Esta semana, Sofía y Mateo **hicieron** de todo para Navidad.
+            en: This week, Sofía and Mateo did all sorts of things for Christmas.
+          - es: El lunes **hicieron** la **lista** de **regalos**. El martes compraron **adornos**.
+            en: On Monday they made the gift list. On Tuesday they bought ornaments.
+          - es: El miércoles, Mateo **quiso** **envolver** un regalo solo… ¡y usó todo el papel!
+            en: On Wednesday, Mateo tried to wrap a present by himself… and used all the paper!
+          - es: Sofía **quería** **hacer** galletas, pero **todavía** no tenía la **receta** de su abuela.
+            en: Sofía wanted to make cookies, but she still didn't have her grandmother's recipe.
+          - es: Al final, la abuela le mandó la receta en una nota de voz… ¡en español, claro!
+            en: In the end, her grandmother sent her the recipe in a voice note… in Spanish, of course!
+          - es: Esta noche **hacen** las **galletas**. Lola **quiere** probar una. ¡No, Lola!
+            en: Tonight they're making the cookies. Lola wants to taste one. No, Lola!
+      - type: voice
+        title: Reto de voz — tu semana
+        prompt:
+          es: "Nota de voz: ¿Qué hiciste esta semana para las fiestas? ¿Qué quieres hacer todavía?"
+          en: "Voice note: What did you do this week for the holidays? What do you still want to do?"
+        starters:
+          - es: Esta semana hice…
+            en: This week I did / made…
+          - es: Todavía quiero…
+            en: I still want to…
+          - es: Quise…, pero no pude.
+            en: I tried to…, but I couldn't.
+    evening:
+      type: conversation
+      title: Viernes en la cocina
+      prompt:
+        es: "Esta noche, cocinen algo juntos, solo en español. ¡El que habla inglés lava los platos! 🍽️"
+        en: "Tonight, cook something together, only in Spanish. Whoever speaks English does the dishes!"
+      starters:
+        - es: ¿Me pasas…?
+          en: Can you pass me…?
+        - es: ¿Qué hago ahora?
+          en: What do I do now?
+        - es: ¡Ya está!
+          en: It's done!
+
+  sat:
+    morning:
+      type: quiz
+      intro: Quiz del sábado — querer + hacer. ¡Opcional! 🎄
+      questions:
+        - question: "[A1] \"What do you want for Christmas?\""
+          options: ["¿Qué quieres para Navidad?", "¿Qué quiere tú para Navidad?", "¿Qué quiero para Navidad?"]
+          answer: 0
+          explanation: "tú → quieres"
+        - question: "[A1] Nosotros ___ el árbol hoy."
+          options: [hacemos, hacen, hago]
+          answer: 0
+          explanation: "nosotros → hacemos"
+        - question: "[A2] The polite way to say \"I'd like to see the ornaments\""
+          options: [Quisiera ver los adornos, Quise ver los adornos, Quiero veo los adornos]
+          answer: 0
+          explanation: "Quisiera + infinitive = I'd like to…"
+        - question: "[A2] Ayer yo ___ la lista."
+          options: [hice, hací, hizo]
+          answer: 0
+          explanation: "yo → hice (past). hizo is él/ella."
+        - question: "[A2] \"As a girl, I always wanted a bike.\""
+          options: ["De niña, siempre quería una bicicleta", "De niña, siempre quise una bicicleta", "De niña, siempre quiero una bicicleta"]
+          answer: 0
+          explanation: "Ongoing wishes in the past → imperfecto: quería."
+        - question: "[B1] \"Mateo quiso envolver el regalo\" means…"
+          options: [Mateo tried to wrap the present, Mateo loved wrapping the present, Mateo will want to wrap the present]
+          answer: 0
+          explanation: "In the preterite, quiso often means 'tried'."
+        - question: "[B1] \"¿Qué harás en Nochebuena?\" means…"
+          options: ["What will you do on Christmas Eve?", "What did you do on Christmas Eve?", "What do you do on Christmas Eve?"]
+          answer: 0
+          explanation: "harás = you will do (future)."
+        - question: "🎁 ¿Quién trae regalos el 6 de enero?"
+          options: [Los Reyes Magos, Papá Noel, El Gordo]
+          answer: 0
+          explanation: "In many Spanish-speaking countries, the Three Kings bring presents on January 6th. (El Gordo is the lottery!)"
+    evening:
+      type: voice
+      title: Reto de voz — fin de semana
+      prompt:
+        es: "Nota de voz: ¿Qué quieres hacer este fin de semana? ¿Y qué hiciste hoy?"
+        en: "Voice note: What do you want to do this weekend? And what did you do today?"
+      starters:
+        - es: Este fin de semana quiero…
+          en: This weekend I want to…
+        - es: Hoy hice…
+          en: Today I did / made…

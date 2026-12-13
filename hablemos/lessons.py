@@ -52,6 +52,15 @@ def load_week(path: Path) -> dict:
     return week
 
 
+def week_verbs(week: dict) -> list[dict]:
+    """A week has either one `verb:` or a list of `verbs:` (review weeks)."""
+    return week.get("verbs") or ([week["verb"]] if week.get("verb") else [])
+
+
+def verb_forms(verb: dict) -> list[str]:
+    return [f for forms in verb.get("tenses", {}).values() for f in forms]
+
+
 def blocks_for(week: dict, dkey: str, slot: str) -> list[dict]:
     entry = (week.get("days") or {}).get(dkey, {}).get(slot)
     if entry is None:

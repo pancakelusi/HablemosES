@@ -8,19 +8,33 @@
 #   times_seen / first_week / last_seen: filled in by `python -m hablemos close`
 #   notes:       anything you want to remember about how she's doing with it
 
+Nochebuena:
+  en: Christmas Eve (f.)
+  pos: noun
+  status: new
+  times_seen: 0
+  forms:
+  - nochebuena
+adorno:
+  en: ornament, decoration (m.)
+  pos: noun
+  status: new
+  times_seen: 0
+  forms:
+  - adornos
 ayer:
   en: yesterday
   pos: adv
   status: reinforce
-  times_seen: 1
-  last_seen: '2026-11-29'
+  times_seen: 2
+  last_seen: '2026-12-06'
   first_week: '2026-11-29'
 café:
   en: coffee; café (m.)
   pos: noun
   status: learning
-  times_seen: 1
-  last_seen: '2026-11-29'
+  times_seen: 2
+  last_seen: '2026-12-06'
   first_week: '2026-11-29'
 cenar:
   en: to have dinner
@@ -35,11 +49,32 @@ cenar:
   times_seen: 1
   last_seen: '2026-11-29'
   first_week: '2026-11-29'
-hacer:
-  en: to do; to make (hace frío = it's cold; hace dos días = two days ago)
+envolver:
+  en: to wrap (envuelvo, envuelves…)
   pos: verb
   status: new
   times_seen: 0
+  forms:
+  - envuelvo
+  - envuelves
+  - envuelve
+  - envolvemos
+  - envuelven
+  - envolví
+  - envolvió
+  - envuelto
+galleta:
+  en: cookie (f.)
+  pos: noun
+  status: new
+  times_seen: 0
+  forms:
+  - galletas
+hacer:
+  en: to do; to make (hace frío = it's cold; hace dos días = two days ago)
+  pos: verb
+  status: learning
+  times_seen: 1
   forms:
   - hago
   - haces
@@ -62,27 +97,42 @@ hacer:
   - harán
   - haciendo
   - hecho
+  last_seen: '2026-12-06'
+  first_week: '2026-12-06'
 idioma:
   en: language (m.!)
   pos: noun
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
   forms:
   - idiomas
+  last_seen: '2026-12-06'
+  first_week: '2026-12-06'
 lago:
   en: lake (m.)
   pos: noun
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
   forms:
   - lagos
-maleta:
-  en: suitcase (f.) — hacer la maleta = to pack
+  last_seen: '2026-12-06'
+  first_week: '2026-12-06'
+lista:
+  en: list (f.)
   pos: noun
   status: new
   times_seen: 0
   forms:
+  - listas
+maleta:
+  en: suitcase (f.) — hacer la maleta = to pack
+  pos: noun
+  status: learning
+  times_seen: 1
+  forms:
   - maletas
+  last_seen: '2026-12-06'
+  first_week: '2026-12-06'
 mucho:
   en: a lot; much
   pos: adv
@@ -91,8 +141,8 @@ mucho:
   - mucha
   - muchos
   - muchas
-  times_seen: 1
-  last_seen: '2026-11-29'
+  times_seen: 2
+  last_seen: '2026-12-06'
   first_week: '2026-11-29'
 parque:
   en: park (m.)
@@ -118,7 +168,7 @@ querer:
   en: to want; to love (someone)
   pos: verb
   status: reinforce
-  times_seen: 1
+  times_seen: 2
   forms:
   - quise
   - quisiste
@@ -130,52 +180,81 @@ querer:
   - queríamos
   - querían
   notes: stem-changing e→ie (quiero, but queremos)
-  last_seen: '2026-11-29'
+  last_seen: '2026-12-06'
   first_week: '2026-11-29'
 quisiera:
   en: I would like (polite form of querer)
   pos: phrase
   status: reinforce
-  times_seen: 1
-  last_seen: '2026-11-29'
+  times_seen: 2
+  last_seen: '2026-12-06'
   first_week: '2026-11-29'
-reunión:
-  en: meeting (f.)
+receta:
+  en: recipe (f.)
   pos: noun
   status: new
   times_seen: 0
   forms:
+  - recetas
+regalo:
+  en: gift, present (m.)
+  pos: noun
+  status: new
+  times_seen: 0
+  forms:
+  - regalos
+reunión:
+  en: meeting (f.)
+  pos: noun
+  status: learning
+  times_seen: 1
+  forms:
   - reuniones
+  last_seen: '2026-12-06'
+  first_week: '2026-12-06'
 también:
   en: also, too
   pos: adv
   status: learning
-  times_seen: 1
-  last_seen: '2026-11-29'
+  times_seen: 2
+  last_seen: '2026-12-06'
   first_week: '2026-11-29'
 tiempo:
   en: weather; time
   pos: noun
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
+  last_seen: '2026-12-06'
+  first_week: '2026-12-06'
 todavía:
   en: still; yet (todavía no = not yet)
   pos: adv
   status: reinforce
-  times_seen: 1
-  last_seen: '2026-11-29'
+  times_seen: 2
+  last_seen: '2026-12-06'
   first_week: '2026-11-29'
 tren:
   en: train (m.)
   pos: noun
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
   forms:
   - trenes
+  last_seen: '2026-12-06'
+  first_week: '2026-12-06'
 viento:
   en: wind (m.)
+  pos: noun
+  status: learning
+  times_seen: 1
+  forms:
+  - vientos
+  last_seen: '2026-12-06'
+  first_week: '2026-12-06'
+árbol:
+  en: tree (m.) — el árbol de Navidad
   pos: noun
   status: new
   times_seen: 0
   forms:
-  - vientos
+  - árboles

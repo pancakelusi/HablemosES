@@ -74,4 +74,8 @@ words actually get used.
 | `quiz` | Telegram quiz polls (`answer` is the 0-based index of the right option) |
 | `note` | any free text (optional hidden `en`) |
 
+Review weeks can list several verbs with `verbs:` instead of `verb:`; the verb card shows them all
+(or a subset with `verbs: [hacer]` on the block). A week can also set its own `schedule:` (time zone
+and slot times), e.g. when the learner is travelling.
+
 A slot can hold one block or a list of blocks. `**bold**` and `_italic_` work in text.

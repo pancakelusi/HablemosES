@@ -157,10 +157,11 @@ def cmd_check(a):
             errors.append(f"{dkey}/{slot}: can't render ({type(e).__name__}: {e})")
 
     text = L.week_text(week)
-    verb = week["verb"]
-    verb_forms = [f for forms in verb["tenses"].values() for f in forms]
-    if not L.word_used(verb["infinitive"], text, verb_forms):
-        warnings.append(f"verb '{verb['infinitive']}' never appears in the week's Spanish")
+    if not L.week_verbs(week):
+        errors.append("no `verb:` or `verbs:` in this week")
+    for verb in L.week_verbs(week):
+        if not L.word_used(verb["infinitive"], text, L.verb_forms(verb)):
+            warnings.append(f"verb '{verb['infinitive']}' never appears in the week's Spanish")
 
     words = week.get("words") or {}
     for group in ("new", "reinforce"):
@@ -218,12 +219,12 @@ def cmd_close(a):
     vocab = L.load_vocab()
     text = L.week_text(week)
     wk = str(week["week_of"])
-    verb = week["verb"]["infinitive"]
+    verbs = {v["infinitive"]: v for v in L.week_verbs(week)}
     touched = []
     for w, info in vocab.items():
         forms = info.get("forms") or []
-        if w == verb:
-            forms = forms + [f for fs in week["verb"]["tenses"].values() for f in fs]
+        if w in verbs:
+            forms = forms + L.verb_forms(verbs[w])
         if L.word_used(w, text, forms):
             info["times_seen"] = info.get("times_seen", 0) + 1
             info["last_seen"] = wk
