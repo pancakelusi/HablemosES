@@ -1,0 +1,248 @@
+# Week 4 — recordar + olvidar · love & family · Christmas week 💕🎄
+# Started late: Sun, Mon and Tue morning are intentionally empty.
+# Tuesday (anniversary) evening opens the week with the verb card + a love-themed prompt.
+# Thu = Nochebuena, Fri = Navidad: lighter, festive content.
+
+week_of: 2026-12-20
+level: review
+
+verbs:
+  - infinitive: recordar
+    meaning: to remember
+    notes: "Stem-changing **o → ue**, except _nosotros_: **recuerdo**, but **recordamos**. In conversation you'll also hear **acordarse de**: _¿Te acuerdas?_ = Do you remember?"
+    tenses:
+      #             yo         tú           él/ella/usted  nosotros      ellos/ustedes
+      presente:    [recuerdo,  recuerdas,   recuerda,      recordamos,   recuerdan]
+      preterito:   [recordé,   recordaste,  recordó,       recordamos,   recordaron]
+      imperfecto:  [recordaba, recordabas,  recordaba,     recordábamos, recordaban]
+    examples:
+      - es: Recuerdo el día que nos conocimos.
+        en: I remember the day we met.
+      - es: ¿Te acuerdas de esa canción?
+        en: Do you remember that song?
+  - infinitive: olvidar
+    meaning: to forget
+    notes: "Regular. For little accidents, Spanish says **se me olvidó**: it slipped my mind (literally, it forgot itself on me)."
+    tenses:
+      presente:    [olvido,    olvidas,     olvida,        olvidamos,    olvidan]
+      preterito:   [olvidé,    olvidaste,   olvidó,        olvidamos,    olvidaron]
+      imperfecto:  [olvidaba,  olvidabas,   olvidaba,      olvidábamos,  olvidaban]
+    examples:
+      - es: Nunca voy a olvidar este día.
+        en: I'll never forget this day.
+      - es: ¡Ay! Se me olvidó el regalo.
+        en: Oh no! I forgot the present.
+
+words:
+  new: [recordar, olvidar, recuerdo, acordarse, familia, juntos, nunca, brindis]
+  reinforce: [regalo, receta, Nochebuena, mucho, ayer, todavía, perro, parque]
+
+days:
+  tue:
+    evening:
+      - type: verb_card
+        title: "Verbos de la semana: recordar + olvidar"
+        intro: "💕 Semana de **amor** y **familia**: lo que recordamos… y lo que nunca olvidamos."
+        tenses: [presente, preterito]
+      - type: conversation
+        title: Charla de hoy — aniversario 💕
+        prompt:
+          es: "Hoy es un día especial. Cada uno cuenta tres cosas que **recuerda** del día en que se conocieron."
+          en: "Today is a special day. Each of you tells three things you remember about the day you met."
+        starters:
+          - es: Recuerdo que…
+            en: I remember that…
+          - es: ¿Te acuerdas de…?
+            en: Do you remember…?
+          - es: Nunca voy a olvidar…
+            en: I'll never forget…
+        questions:
+          - es: ¿Qué recuerdas de nuestra primera cita?
+            en: What do you remember about our first date?
+          - es: ¿Qué es lo que más te gusta de estar juntos?
+            en: What do you like most about being together?
+        closing: "¡Feliz aniversario! 🥂"
+
+  wed:
+    morning:
+      - type: story
+        title: ¿Te acuerdas?
+        glosses:
+          cumplen cinco años juntos: they've been together five years
+          nos conocimos: we met
+          paraguas: umbrella
+          me prestaste: you lent me
+          devolvértelo: to give it back to you
+        lines:
+          - es: Hoy Sofía y Mateo cumplen cinco años **juntos**.
+            en: Today Sofía and Mateo have been together for five years.
+          - es: —¿Te **acuerdas** del día que nos conocimos? —pregunta Mateo.
+            en: '"Do you remember the day we met?" Mateo asks.'
+          - es: —¡Claro que lo **recuerdo**! Fue en el **parque**. Llovía **mucho** y tú no tenías paraguas.
+            en: '"Of course I remember! It was in the park. It was raining a lot and you didn''t have an umbrella."'
+          - es: —Y tú me prestaste el tuyo… y yo **olvidé** devolvértelo.
+            en: '"And you lent me yours… and I forgot to give it back to you."'
+          - es: —**Nunca** **olvido** ese día. ¡Ni ese paraguas!
+            en: '"I never forget that day. Or that umbrella!"'
+          - es: Lola, la **perra**, no **recuerda** nada de eso. Ella solo **recuerda** dónde está su comida.
+            en: Lola, the dog, doesn't remember any of that. She only remembers where her food is.
+        question:
+          es: ¿Qué olvidó Mateo?
+          en: What did Mateo forget?
+      - type: recall
+        items:
+          - en: Do you remember?
+            es: ¿Recuerdas? / ¿Te acuerdas?
+          - en: I remember the day we met.
+            es: Recuerdo el día que nos conocimos.
+          - en: I forgot my umbrella.
+            es: Olvidé mi paraguas.
+          - en: I'll never forget this day.
+            es: Nunca voy a olvidar este día.
+            hint: Nunca voy a
+    evening:
+      type: conversation
+      title: Charla de hoy — recuerdos favoritos
+      prompt:
+        es: "¿Cuál es tu **recuerdo** favorito de este año? ¿Y de los dos juntos?"
+        en: "What's your favorite memory from this year? And of the two of you together?"
+      starters:
+        - es: Mi recuerdo favorito es…
+          en: My favorite memory is…
+        - es: ¿Te acuerdas cuando…?
+          en: Do you remember when…?
+        - es: Todavía recuerdo…
+          en: I still remember…
+
+  thu:
+    morning:
+      - type: story
+        title: Nochebuena en familia
+        glosses:
+          los primos: the cousins
+          tocaba el cuatro: played the cuatro (a small Venezuelan guitar)
+          historias: stories
+          nadie: nobody
+        lines:
+          - es: Es **Nochebuena**. Toda la **familia** está en casa de la abuela.
+            en: It's Christmas Eve. The whole family is at grandma's house.
+          - es: La abuela **recuerda** las Navidades de cuando era niña.
+            en: Grandma remembers the Christmases from when she was a girl.
+          - es: "—Cada año, mi mamá **hacía** hallacas y mi papá tocaba el cuatro —**recuerda**."
+            en: '"Every year, my mom made hallacas and my dad played the cuatro," she remembers.'
+          - es: Los primos **olvidan** sus teléfonos y escuchan las historias.
+            en: The cousins forget their phones and listen to the stories.
+          - es: Al final, alguien pregunta —¿Y los **regalos**? ¡Eso nadie lo **olvidó**!
+            en: In the end, someone asks, "And the presents?" Nobody forgot that!
+      - type: recall
+        items:
+          - en: My grandmother remembers everything.
+            es: Mi abuela recuerda todo.
+          - en: As a kid, I always forgot my gloves.
+            es: De niña, siempre olvidaba mis guantes.
+          - en: Don't forget the presents!
+            es: ¡No olvides los regalos!
+            hint: No olvides
+    evening:
+      type: conversation
+      title: Nochebuena — un brindis 🥂
+      prompt:
+        es: "Esta noche, cada uno hace un **brindis** corto en español: algo que recuerda de este año y algo que quiere el próximo año."
+        en: "Tonight, each of you makes a short toast in Spanish: something you remember from this year and something you want next year."
+      starters:
+        - es: Quiero hacer un brindis por…
+          en: I'd like to make a toast to…
+        - es: Este año nunca voy a olvidar…
+          en: This year I'll never forget…
+        - es: El próximo año quiero…
+          en: Next year I want…
+      closing: "¡Feliz Nochebuena! 🎄"
+
+  fri:
+    morning:
+      - type: note
+        text: "🎄 **¡Feliz Navidad!** Hoy, solo un reto pequeño (¡cinco minutos!)."
+        en: "Merry Christmas! Today, just a small challenge (five minutes!)."
+      - type: gap_fill
+        title: Completa — recordar y olvidar
+        items:
+          - es: Yo siempre ___ mis llaves. (olvidar)
+            answer: olvido
+            en: I always forget my keys.
+          - es: ¿Tú ___ su nombre? (recordar)
+            answer: recuerdas
+            en: Do you remember his/her name?
+          - es: Nosotros ___ bien ese día. (recordar)
+            answer: recordamos
+            en: We remember that day well. (no o → ue for nosotros!)
+          - es: Ayer Mateo ___ el regalo en el tren. (olvidar)
+            answer: olvidó
+            en: Yesterday Mateo forgot the present on the train.
+          - es: De niño, siempre ___ las canciones de Navidad. (recordar)
+            answer: recordaba
+            en: As a boy, he always remembered the Christmas songs.
+          - es: ¡Ay! Se me ___ la receta. (olvidar)
+            answer: olvidó
+            en: Oh no! I forgot the recipe. (it slipped my mind)
+    evening:
+      type: conversation
+      title: Navidad — lo mejor del día
+      prompt:
+        es: "¿Qué fue lo mejor de hoy? ¿Qué quieres recordar de esta Navidad?"
+        en: "What was the best part of today? What do you want to remember from this Christmas?"
+      starters:
+        - es: Lo que más recuerdo de hoy es…
+          en: What I remember most about today is…
+        - es: Quiero recordar…
+          en: I want to remember…
+        - es: Se me olvidó…
+          en: I forgot… (it slipped my mind)
+
+  sat:
+    morning:
+      type: quiz
+      intro: Quiz del sábado — recordar + olvidar. ¡Opcional! 💕
+      questions:
+        - question: "[A1] \"I remember\""
+          options: [Recuerdo, Recordo, Recuerda]
+          answer: 0
+          explanation: "yo → recuerdo (o → ue)"
+        - question: "[A1] Nosotros ___ ese día."
+          options: [recordamos, recuerdamos, recuerdan]
+          answer: 0
+          explanation: "nosotros keeps the o: recordamos (just like queremos)."
+        - question: "[A2] \"I forgot my umbrella.\""
+          options: [Olvidé mi paraguas, Olvida mi paraguas, Olvidaré mi paraguas]
+          answer: 0
+          explanation: "One finished event in the past → olvidé."
+        - question: "[A2] \"¿Te acuerdas?\" means…"
+          options: ["Do you remember?", "Do you agree?", "Are you awake?"]
+          answer: 0
+          explanation: "acordarse de = recordar. Very common in conversation."
+        - question: "[A2] \"As a kid, I always forgot my gloves.\""
+          options: ["De niña, siempre olvidaba mis guantes", "De niña, siempre olvidé mis guantes", "De niña, siempre olvido mis guantes"]
+          answer: 0
+          explanation: "Habits in the past → imperfecto: olvidaba."
+        - question: "[B1] \"Se me olvidó la receta\" means…"
+          options: ["I forgot the recipe (oops!)", "The recipe forgot me", "I'll forget the recipe"]
+          answer: 0
+          explanation: "se me olvidó = it slipped my mind. Softer, accidental."
+        - question: "[B1] \"¡No olvides los regalos!\" means…"
+          options: ["Don't forget the presents!", "You didn't forget the presents", "I won't forget the presents"]
+          answer: 0
+          explanation: "No + olvides = a negative command to tú."
+        - question: "[Repaso] \"What do you want to do tomorrow?\""
+          options: ["¿Qué quieres hacer mañana?", "¿Qué quieres haces mañana?", "¿Qué quiere hacer tú mañana?"]
+          answer: 0
+          explanation: "querer (conjugated) + hacer (infinitive)."
+    evening:
+      type: voice
+      title: Reto de voz — esta Navidad
+      prompt:
+        es: "Nota de voz: ¿Qué recuerdas de esta Navidad? ¿Qué no quieres olvidar nunca?"
+        en: "Voice note: What do you remember from this Christmas? What do you never want to forget?"
+      starters:
+        - es: De esta Navidad recuerdo…
+          en: From this Christmas I remember…
+        - es: Nunca quiero olvidar…
+          en: I never want to forget…
