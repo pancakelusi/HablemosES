@@ -12,16 +12,30 @@ Nochebuena:
   en: Christmas Eve (f.)
   pos: noun
   status: learning
-  times_seen: 1
+  times_seen: 2
   forms:
   - nochebuena
-  last_seen: '2026-12-13'
+  last_seen: '2026-12-20'
   first_week: '2026-12-13'
+Nochevieja:
+  en: New Year's Eve (f.)
+  pos: noun
+  status: new
+  times_seen: 0
+  forms:
+  - nochevieja
+abrigo:
+  en: coat (m.)
+  pos: noun
+  status: new
+  times_seen: 0
+  forms:
+  - abrigos
 acordarse:
   en: to remember (¿te acuerdas? = do you remember?)
   pos: verb
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
   forms:
   - acuerdo
   - acuerdas
@@ -32,6 +46,8 @@ acordarse:
   - acordaste
   - acordó
   - acuerdes
+  last_seen: '2026-12-20'
+  first_week: '2026-12-20'
 adorno:
   en: ornament, decoration (m.)
   pos: noun
@@ -45,14 +61,21 @@ ayer:
   en: yesterday
   pos: adv
   status: learning
-  times_seen: 3
-  last_seen: '2026-12-13'
+  times_seen: 4
+  last_seen: '2026-12-20'
   first_week: '2026-11-29'
+brindar:
+  en: to toast (brindar por = to toast to); also to offer
+  pos: verb
+  status: new
+  times_seen: 0
 brindis:
   en: a toast (m.) — hacer un brindis
   pos: noun
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
+  last_seen: '2026-12-20'
+  first_week: '2026-12-20'
 café:
   en: coffee; café (m.)
   pos: noun
@@ -60,6 +83,11 @@ café:
   times_seen: 3
   last_seen: '2026-12-13'
   first_week: '2026-11-29'
+celebrar:
+  en: to celebrate
+  pos: verb
+  status: new
+  times_seen: 0
 cenar:
   en: to have dinner
   pos: verb
@@ -92,10 +120,12 @@ envolver:
 familia:
   en: family (f.)
   pos: noun
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
   forms:
   - familias
+  last_seen: '2026-12-20'
+  first_week: '2026-12-20'
 galleta:
   en: cookie (f.)
   pos: noun
@@ -109,7 +139,7 @@ hacer:
   en: to do; to make (hace frío = it's cold; hace dos días = two days ago)
   pos: verb
   status: learning
-  times_seen: 2
+  times_seen: 3
   forms:
   - hago
   - haces
@@ -132,7 +162,7 @@ hacer:
   - harán
   - haciendo
   - hecho
-  last_seen: '2026-12-13'
+  last_seen: '2026-12-20'
   first_week: '2026-12-06'
 idioma:
   en: language (m.!)
@@ -146,12 +176,14 @@ idioma:
 juntos:
   en: together
   pos: adv
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
   forms:
   - juntas
   - junto
   - junta
+  last_seen: '2026-12-20'
+  first_week: '2026-12-20'
 lago:
   en: lake (m.)
   pos: noun
@@ -187,27 +219,31 @@ mucho:
   - mucha
   - muchos
   - muchas
-  times_seen: 3
-  last_seen: '2026-12-13'
+  times_seen: 4
+  last_seen: '2026-12-20'
   first_week: '2026-11-29'
 nunca:
   en: never
   pos: adv
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
+  last_seen: '2026-12-20'
+  first_week: '2026-12-20'
 olvidar:
   en: to forget (se me olvidó = it slipped my mind)
   pos: verb
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
+  last_seen: '2026-12-20'
+  first_week: '2026-12-20'
 parque:
   en: park (m.)
   pos: noun
   status: learning
   forms:
   - parques
-  times_seen: 1
-  last_seen: '2026-11-29'
+  times_seen: 2
+  last_seen: '2026-12-20'
   first_week: '2026-11-29'
 perro:
   en: dog (m.)
@@ -217,9 +253,16 @@ perro:
   - perra
   - perros
   - perras
-  times_seen: 1
-  last_seen: '2026-11-29'
+  times_seen: 2
+  last_seen: '2026-12-20'
   first_week: '2026-11-29'
+propósito:
+  en: resolution, purpose (m.)
+  pos: noun
+  status: new
+  times_seen: 0
+  forms:
+  - propósitos
 querer:
   en: to want; to love (someone)
   pos: verb
@@ -249,31 +292,35 @@ receta:
   en: recipe (f.)
   pos: noun
   status: learning
-  times_seen: 1
+  times_seen: 2
   forms:
   - recetas
-  last_seen: '2026-12-13'
+  last_seen: '2026-12-20'
   first_week: '2026-12-13'
 recordar:
   en: to remember (recuerdo, recuerdas… but recordamos)
   pos: verb
-  status: new
-  times_seen: 0
+  status: learning
+  times_seen: 1
+  last_seen: '2026-12-20'
+  first_week: '2026-12-20'
 recuerdo:
   en: a memory (m.); also 'I remember'
-  pos: noun
-  status: new
-  times_seen: 0
-  forms:
-  - recuerdos
-regalo:
-  en: gift, present (m.)
   pos: noun
   status: learning
   times_seen: 1
   forms:
+  - recuerdos
+  last_seen: '2026-12-20'
+  first_week: '2026-12-20'
+regalo:
+  en: gift, present (m.)
+  pos: noun
+  status: learning
+  times_seen: 2
+  forms:
   - regalos
-  last_seen: '2026-12-13'
+  last_seen: '2026-12-20'
   first_week: '2026-12-13'
 reunión:
   en: meeting (f.)
@@ -284,6 +331,16 @@ reunión:
   - reuniones
   last_seen: '2026-12-06'
   first_week: '2026-12-06'
+salud:
+  en: health; ¡Salud! = cheers!
+  pos: noun
+  status: new
+  times_seen: 0
+suerte:
+  en: luck (f.)
+  pos: noun
+  status: new
+  times_seen: 0
 también:
   en: also, too
   pos: adv
@@ -302,18 +359,25 @@ todavía:
   en: still; yet (todavía no = not yet)
   pos: adv
   status: reinforce
-  times_seen: 3
-  last_seen: '2026-12-13'
+  times_seen: 4
+  last_seen: '2026-12-20'
   first_week: '2026-11-29'
 tren:
   en: train (m.)
   pos: noun
   status: learning
-  times_seen: 1
+  times_seen: 2
   forms:
   - trenes
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-20'
   first_week: '2026-12-06'
+uva:
+  en: grape (f.)
+  pos: noun
+  status: new
+  times_seen: 0
+  forms:
+  - uvas
 viento:
   en: wind (m.)
   pos: noun

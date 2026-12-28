@@ -1,0 +1,306 @@
+# Week 5 — celebrar + brindar · New Year's in Madrid 🇪🇸🍇🥂
+# Started late: Sun and Mon morning are intentionally empty; Monday evening opens the week.
+# On Madrid time all week (Tue = travel day, Wed = arrival, Thu = Nochevieja, Fri = Año Nuevo).
+# Vacation-friendly send times.
+
+week_of: 2026-12-27
+level: review
+
+schedule:
+  timezone: Europe/Madrid
+  slots:
+    morning: "09:30"   # 3:30am New York
+    evening: "19:00"   # 1:00pm New York
+
+verbs:
+  - infinitive: celebrar
+    meaning: to celebrate
+    notes: "Regular. Careful: **celebramos** is both _we celebrate_ and _we celebrated_. Context tells you which!"
+    tenses:
+      #             yo          tú            él/ella/usted  nosotros       ellos/ustedes
+      presente:    [celebro,    celebras,     celebra,       celebramos,    celebran]
+      preterito:   [celebré,    celebraste,   celebró,       celebramos,    celebraron]
+      futuro:      [celebraré,  celebrarás,   celebrará,     celebraremos,  celebrarán]
+    examples:
+      - es: ¿Cómo celebras el Año Nuevo?
+        en: How do you celebrate New Year's?
+      - es: El año pasado celebramos en casa.
+        en: Last year we celebrated at home.
+  - infinitive: brindar
+    meaning: to toast · to offer
+    notes: "**brindar por** = to toast to: _¡Brindo por ti!_ And when you clink glasses: **¡Salud!** In formal Spanish, brindar also means _to offer_: _brindar apoyo_ = to offer support."
+    tenses:
+      presente:    [brindo,     brindas,      brinda,        brindamos,     brindan]
+      preterito:   [brindé,     brindaste,    brindó,        brindamos,     brindaron]
+      futuro:      [brindaré,   brindarás,    brindará,      brindaremos,   brindarán]
+    examples:
+      - es: ¿Brindamos?
+        en: Shall we toast?
+      - es: Brindo por la familia.
+        en: I toast to family.
+
+words:
+  new: [celebrar, brindar, Nochevieja, uva, suerte, propósito, abrigo, salud]
+  reinforce: [brindis, familia, juntos, olvidar, acordarse, maleta, viento]
+
+days:
+  mon:
+    evening:
+      - type: verb_card
+        title: "Verbos de la semana: celebrar + brindar"
+        intro: "🥂 Última semana del año… ¡y en **Madrid**! Esta semana: celebrar y brindar."
+        tenses: [presente, preterito]
+      - type: conversation
+        title: Charla de hoy — ¿qué celebramos?
+        prompt:
+          es: "Hagan una lista: cinco cosas de 2026 que quieren **celebrar**."
+          en: "Make a list: five things from 2026 you want to celebrate."
+        starters:
+          - es: Quiero celebrar…
+            en: I want to celebrate…
+          - es: Este año celebramos…
+            en: This year we celebrated…
+          - es: Brindo por…
+            en: I toast to…
+
+  tue:
+    morning:
+      - type: story
+        title: ¡Nos vamos a Madrid!
+        glosses:
+          se van: they're leaving
+          copas: (stemmed) glasses
+          esta vez: this time
+          descubre: discovers
+        lines:
+          - es: Sofía y Mateo **hacen** la **maleta** otra vez. ¡Se van a Madrid!
+            en: Sofía and Mateo are packing their suitcase again. They're off to Madrid!
+          - es: Van a **celebrar** el Año Nuevo con la **familia** de Mateo.
+            en: They're going to celebrate New Year's with Mateo's family.
+          - es: En el avión, Mateo pide dos copas. —¿**Brindamos**? —pregunta.
+            en: On the plane, Mateo orders two glasses. "Shall we toast?" he asks.
+          - es: —¡Claro! **Brindo** por el viaje… y por no **olvidar** nada esta vez.
+            en: '"Of course! I toast to the trip… and to not forgetting anything this time."'
+          - es: Pero en Madrid, Sofía descubre que **olvidó** su **abrigo**. ¡Y **hace** frío y **viento**!
+            en: But in Madrid, Sofía discovers she forgot her coat. And it's cold and windy!
+        question:
+          es: ¿Qué olvidó Sofía?
+          en: What did Sofía forget?
+      - type: recall
+        items:
+          - en: We're off to Madrid!
+            es: ¡Nos vamos a Madrid!
+          - en: Shall we toast?
+            es: ¿Brindamos?
+          - en: I toast to the trip.
+            es: Brindo por el viaje.
+          - en: I forgot my coat.
+            es: Olvidé mi abrigo.
+    evening:
+      type: voice
+      title: Reto de voz — de viaje ✈️
+      prompt:
+        es: "Nota de voz: ¿Qué quieres hacer en Madrid? ¿Y cómo quieres celebrar el Año Nuevo?"
+        en: "Voice note: What do you want to do in Madrid? And how do you want to celebrate New Year's?"
+      starters:
+        - es: En Madrid quiero…
+          en: In Madrid I want to…
+        - es: Para Año Nuevo quiero celebrar…
+          en: For New Year's I want to celebrate…
+
+  wed:
+    morning:
+      - type: story
+        title: Nochevieja en Madrid
+        glosses:
+          última: last
+          frente a: in front of
+          campanada: chime (of a clock)
+          tendrás: you'll have
+          ropa interior: underwear
+        lines:
+          - es: En España, la última noche del año se llama **Nochevieja**.
+            en: In Spain, the last night of the year is called Nochevieja.
+          - es: Miles de personas la **celebran** en la Puerta del Sol, frente a un reloj muy famoso.
+            en: Thousands of people celebrate it in the Puerta del Sol, in front of a very famous clock.
+          - es: A medianoche, con cada campanada, comen una **uva**. ¡Son doce **uvas** en total!
+            en: At midnight, with each chime, they eat a grape. That's twelve grapes in total!
+          - es: Dicen que si comes las doce a tiempo, tendrás **suerte** todo el año.
+            en: They say that if you eat all twelve in time, you'll have luck all year.
+          - es: Después, todos **brindan** y gritan —¡Feliz Año Nuevo!
+            en: Afterwards, everyone toasts and shouts, "Happy New Year!"
+          - es: Y mucha gente lleva ropa interior roja… ¡para la buena **suerte**!
+            en: And lots of people wear red underwear… for good luck!
+        question:
+          es: ¿Cuántas uvas comen en Nochevieja?
+          en: How many grapes do they eat on New Year's Eve?
+      - type: recall
+        items:
+          - en: How do you celebrate New Year's Eve?
+            es: ¿Cómo celebras la Nochevieja?
+          - en: We eat twelve grapes.
+            es: Comemos doce uvas.
+          - en: Everyone toasts at midnight.
+            es: Todos brindan a medianoche.
+          - en: Good luck!
+            es: ¡Buena suerte!
+    evening:
+      type: conversation
+      title: Charla de hoy — Años Nuevos
+      prompt:
+        es: "¿Cómo **celebraban** el Año Nuevo de niños? ¿Y cómo quieren celebrarlo **juntos** este año?"
+        en: "How did you celebrate New Year's as kids? And how do you want to celebrate it together this year?"
+      starters:
+        - es: De niña, celebrábamos…
+          en: As a girl, we used to celebrate…
+        - es: ¿Te acuerdas del Año Nuevo pasado?
+          en: Do you remember last New Year's?
+        - es: Este año quiero…
+          en: This year I want to…
+      questions:
+        - es: ¿Comemos las doce uvas?
+          en: Shall we eat the twelve grapes?
+        - es: ¿Por qué quieres brindar?
+          en: What do you want to toast to?
+
+  thu:
+    morning:
+      - type: dialogue
+        title: Las uvas 🍇
+        intro: "Nochevieja en casa de Carmen, la mamá de Mateo."
+        glosses:
+          tengo miedo: I'm scared
+          un consejo: a piece of advice
+          semillas: seeds
+          a tiempo: in time
+          con la boca llena: with my mouth full
+        lines:
+          - speaker: Carmen
+            es: ¡Esta noche **celebramos** en casa! ¿Ya tienen sus **uvas**?
+            en: Tonight we celebrate at home! Do you have your grapes yet?
+          - speaker: Sofía
+            es: Sí, pero tengo miedo. ¡Doce **uvas** en doce campanadas!
+            en: Yes, but I'm scared. Twelve grapes in twelve chimes!
+          - speaker: Carmen
+            es: "Es fácil. Un consejo: uvas pequeñas y sin semillas."
+            en: "It's easy. A piece of advice: small grapes, no seeds."
+          - speaker: Mateo
+            es: El año pasado no terminé a tiempo… y **celebré** con la boca llena.
+            en: Last year I didn't finish in time… and I celebrated with my mouth full.
+          - speaker: Carmen
+            es: ¡Ja! Y luego **brindamos**. ¿Por qué **brindamos** este año?
+            en: Ha! And then we toast. What shall we toast to this year?
+          - speaker: Sofía
+            es: "**Brindo** por la **familia**… ¡y por las uvas sin semillas!"
+            en: I toast to family… and to seedless grapes!
+      - type: recall
+        items:
+          - en: Tonight we celebrate at home.
+            es: Esta noche celebramos en casa.
+          - en: I didn't finish in time.
+            es: No terminé a tiempo.
+          - en: I toast to family!
+            es: ¡Brindo por la familia!
+    evening:
+      type: conversation
+      title: Nochevieja — el brindis 🥂
+      prompt:
+        es: "Antes de las uvas, cada uno hace un **brindis** en español: tres cosas de 2026 que quiere celebrar."
+        en: "Before the grapes, each of you makes a toast in Spanish: three things from 2026 you want to celebrate."
+      starters:
+        - es: Brindo por…
+          en: I toast to…
+        - es: Este año celebramos…
+          en: This year we celebrated…
+        - es: ¡Salud y feliz Año Nuevo!
+          en: Cheers and happy New Year!
+      closing: "¡Feliz Año Nuevo! 🍇🥂"
+
+  fri:
+    morning:
+      - type: story
+        title: Churros en Año Nuevo
+        glosses:
+          se despierta: wakes up
+          desayunar: to have breakfast
+          levanta su taza: raises his cup
+          riendo: laughing
+          se puede: you can (one can)
+        lines:
+          - es: El primero de enero, Madrid se despierta tarde.
+            en: On January 1st, Madrid wakes up late.
+          - es: Sofía, Mateo y Carmen van a desayunar chocolate con churros.
+            en: Sofía, Mateo and Carmen go out for hot chocolate and churros for breakfast.
+          - es: Es una tradición después de **celebrar** toda la noche.
+            en: It's a tradition after celebrating all night.
+          - es: Mateo levanta su taza. —¡**Brindo** por 2027!
+            en: Mateo raises his cup. "I toast to 2027!"
+          - es: —¿Se puede **brindar** con chocolate? —pregunta Sofía, riendo.
+            en: '"Can you toast with hot chocolate?" Sofía asks, laughing.'
+          - es: —¡En Madrid se puede **brindar** con todo!
+            en: '"In Madrid you can toast with anything!"'
+    evening:
+      type: conversation
+      title: Charla de hoy — propósitos de Año Nuevo
+      prompt:
+        es: "¿Qué van a hacer en 2027? Cada uno dice tres **propósitos**."
+        en: "What are you going to do in 2027? Each of you says three resolutions."
+      starters:
+        - es: En 2027, voy a…
+          en: In 2027, I'm going to…
+        - es: Este año quiero…
+          en: This year I want to…
+        - es: Celebraremos…
+          en: We'll celebrate…
+      closing: "¡Feliz 2027! ✨"
+
+  sat:
+    morning:
+      type: quiz
+      intro: Quiz del sábado — celebrar + brindar. ¡Opcional! 🥂
+      questions:
+        - question: "[A1] \"We celebrate\""
+          options: [Celebramos, Celebran, Celebro]
+          answer: 0
+          explanation: "nosotros → celebramos"
+        - question: "[A1] \"¿Brindamos?\" means…"
+          options: ["Shall we toast?", "Are we done?", "Shall we dance?"]
+          answer: 0
+          explanation: "brindar = to toast. ¿Brindamos? = Shall we toast?"
+        - question: "[A2] Ayer nosotros ___ el cumpleaños de Mateo."
+          options: [celebramos, celebré, celebraron]
+          answer: 0
+          explanation: "nosotros → celebramos, the same in present and past. 'Ayer' tells you it's past."
+        - question: "[A2] \"I toasted to family.\""
+          options: [Brindé por la familia, Brindaba por la familia, Brindaré por la familia]
+          answer: 0
+          explanation: "One finished action → pretérito: brindé."
+        - question: "[A2] 🍇 ¿Cuántas uvas se comen en Nochevieja en España?"
+          options: [Doce, Siete, Veinticuatro]
+          answer: 0
+          explanation: "Doce, una con cada campanada de medianoche."
+        - question: "[B1] \"En 2027 celebraremos…\" means…"
+          options: ["In 2027 we will celebrate…", "In 2027 we celebrated…", "In 2027 we celebrate…"]
+          answer: 0
+          explanation: "-remos = nosotros, future: celebraremos."
+        - question: "[B1] In formal Spanish, \"brindar apoyo\" means…"
+          options: [to offer support, to toast to support, to break support]
+          answer: 0
+          explanation: "brindar = to offer: brindar apoyo, brindar una oportunidad. You'll see it in formal and UN-style Spanish."
+        - question: "[Repaso] \"Do you remember New Year's Eve?\""
+          options: ["¿Te acuerdas de la Nochevieja?", "¿Te recuerdas de la Nochevieja?", "¿Acuerdas la Nochevieja?"]
+          answer: 0
+          explanation: "acordarse DE: ¿Te acuerdas de…? (Or simply: ¿Recuerdas la Nochevieja?)"
+    evening:
+      type: voice
+      title: Reto de voz — Año Nuevo
+      prompt:
+        es: "Nota de voz: ¿Cómo celebraste el Año Nuevo? Cuenta tres cosas."
+        en: "Voice note: How did you celebrate New Year's? Tell three things."
+      starters:
+        - es: Celebré con…
+          en: I celebrated with…
+        - es: Brindamos por…
+          en: We toasted to…
+        - es: Comí las doce uvas y…
+          en: I ate the twelve grapes and…
